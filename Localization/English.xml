@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <youtubeJukebox.modname>YouTube Jukebox</youtubeJukebox.modname>
+  <!-- interaction UI -->
+  <youtubeJukebox.ui.title>Song request</youtubeJukebox.ui.title>
+  <youtubeJukebox.ui.pay>Pay</youtubeJukebox.ui.pay>
+  <youtubeJukebox.ui.cancel>Cancel</youtubeJukebox.ui.cancel>
+  <!-- server chat messages -->
+  <youtubeJukebox.msg.busy>A song is already playing, try again when it ends.</youtubeJukebox.msg.busy>
+  <youtubeJukebox.msg.loadfailed>Could not load that song ([reason]).</youtubeJukebox.msg.loadfailed>
+  <youtubeJukebox.msg.nowallet>You have no wallet to pay with.</youtubeJukebox.msg.nowallet>
+  <youtubeJukebox.msg.notenough>Not enough money, you need [money] mk.</youtubeJukebox.msg.notenough>
+  <youtubeJukebox.msg.paid>[player] paid [money] mk for [song].</youtubeJukebox.msg.paid>
+</infotexts>

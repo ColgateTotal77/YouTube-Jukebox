@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Ukrainian" nowhitespace="false" translatedname="Українська">
+  <youtubeJukebox.modname>YouTube Jukebox — Музичний автомат</youtubeJukebox.modname>
+  <!-- interaction UI -->
+  <youtubeJukebox.ui.title>Замовити пісню</youtubeJukebox.ui.title>
+  <youtubeJukebox.ui.pay>Сплатити</youtubeJukebox.ui.pay>
+  <youtubeJukebox.ui.cancel>Скасувати</youtubeJukebox.ui.cancel>
+  <!-- server chat messages -->
+  <youtubeJukebox.msg.busy>Вже грає інша пісня, спробуйте, коли вона закінчиться.</youtubeJukebox.msg.busy>
+  <youtubeJukebox.msg.loadfailed>Не вдалося завантажити пісню ([reason]).</youtubeJukebox.msg.loadfailed>
+  <youtubeJukebox.msg.nowallet>У вас немає гаманця для оплати.</youtubeJukebox.msg.nowallet>
+  <youtubeJukebox.msg.notenough>Недостатньо грошей, потрібно [money] мк.</youtubeJukebox.msg.notenough>
+  <youtubeJukebox.msg.paid>[player] заплатив [money] мк за [song].</youtubeJukebox.msg.paid>
+</infotexts>
